@@ -5,7 +5,7 @@ go 1.21
 require (
 	github.com/emirpasic/gods v1.18.1
 	github.com/thoas/go-funk v0.9.2
-	github.com/yashan-technologies/yashandb-go v1.4.5-0.20261217135721-f2cff1c0808b
+	github.com/yashan-technologies/yashandb-go v1.4.5-0.20261218063022-191d76e233e6
 	gorm.io/gorm v1.31.1
 )
 
